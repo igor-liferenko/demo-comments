@@ -1,6 +1,10 @@
 fontmapfile "gbsnu.map";
 prologues:=3;
 
+verbatimtex
+\magnification=\magstep2
+etex
+
 beginfig(1);
 draw btex
 \font\\=gbsnu8d \\\char119 % U+8D77
