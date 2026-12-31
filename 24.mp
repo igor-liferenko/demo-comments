@@ -1,4 +1,3 @@
-verbatimtex \magnification=\magstep2 etex
 fontmapfile "gbsnu.map";
 prologues:=3;
 
